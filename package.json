@@ -1,0 +1,32 @@
+{
+  "name": "restaurant-page",
+  "version": "1.0.0",
+  "description": "This is an open source project. The aim is to practice and get acquainted with webpack, ESM and npm package management",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "bundle": "webpack",
+    "dev": "webpack serve"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/unggie/restaurant-page.git"
+  },
+  "author": "Phiri_Ungweru phiriungweru@gmail.com",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/unggie/restaurant-page/issues"
+  },
+  "homepage": "https://github.com/unggie/restaurant-page#readme",
+  "devDependencies": {
+    "css-loader": "^7.1.2",
+    "html-loader": "^5.1.0",
+    "style-loader": "^4.0.0",
+    "webpack": "^5.102.1",
+    "webpack-cli": "^6.0.1",
+    "webpack-dev-server": "^5.2.2"
+  },
+  "dependencies": {
+    "html-webpack-plugin": "^5.6.4"
+  }
+}
