@@ -11,9 +11,20 @@ export const home = () => {
     const circle1 = makeElement("div", "", "circle1");
     const circle2 = makeElement("div", "", "circle2");
     const image = makeElement("img", "", "image");
+    
+    const headingOne = makeElement("h1", "Tasty Food", "heading-one");
+    const subHeading = makeElement("h1", "Collections", "sub-heading");
+    const paragraph = makeElement("p", article, "paragraph");
+    
+    const buttonDiv = makeElement("div", "", "button-div");
+    const buttonOne = makeElement("button", "make order", "button-one")
+    const buttonTwo = makeElement("button", "Delivery", "button-two")
+    
     image.src = `${img}`;
-
+    
     appendElement(imgDiv, circle1, circle2, image);
+    appendElement(buttonDiv, buttonOne, buttonTwo)
+    appendElement(left, headingOne, subHeading, paragraph, buttonDiv);
     appendElement(right, imgDiv);
     appendElement(container, left, right);
 

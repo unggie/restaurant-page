@@ -15,8 +15,10 @@ html{
 body{
     background-color: var(--bg-clr);
     overflow-x: hidden;
-    padding: 0 55px;
+    padding: 0 60px;
 }
+
+
 
 /* Navigation bar styles */
 .nav-bar{
@@ -72,8 +74,9 @@ body{
 
 }
 
-/* Home page styles */
 
+
+/* Home page styles */
 .container{
     display: flex;
     height: 80vh;
@@ -83,11 +86,59 @@ body{
 .article-div{
     /* background-color: #2b2b2b; */
     background: var(--bg-clr);
-    border: 1px solid var(--logo-clr);
+    /* border: 1px solid black; */
     flex-grow: 1;
+    display: flex;
+    flex-direction: column;
 }
+
+.heading-one{
+    color: #181818;
+    font-size: 7rem;
+    /* text-align: center; */
+}
+
+.sub-heading{
+    color: var(--logo-clr);
+    font-size: 7rem;
+}
+.paragraph{
+    color: #181818;
+    width: 60ch;
+    font-size: 1.3rem;
+    padding-left: 10px;
+}
+
+.button-div{
+    display: flex;
+    gap: 10px;
+    padding: 10px 0 0 10px;
+}
+
+.button-one, .button-two {
+    width: 175px;
+    height: 40px;
+    color: var(--bg-clr);
+    border: none;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    box-shadow: 1px 1px 2px #d3d3d3;
+    transition: 250ms ease all;
+}
+.button-one{
+    background: #ffca8efb;
+}
+.button-two{
+    background-color: var(--bg-clr);
+    color: var(--logo-clr);
+}
+
+.button-one:hover, .button-two:hover{
+    cursor: pointer;
+    box-shadow: 1px 1px 5px #afafaf;
+}
+
 .visual-div{
-    /* flex-grow: 1; */
     display: flex;
     justify-content: flex-end;
     align-items: center;    
@@ -100,7 +151,6 @@ body{
     justify-content: flex-end;
     position: relative;
 }
-
 .circle1{
     background: var(--bg-clr);
     width: 100px;
@@ -124,6 +174,6 @@ body{
     border-radius: 60% 40% 29% 71% / 66% 40% 60% 34% ;
 }
 img{
-    width: 465px;
-    height: 465px;
+    width: 480px;
+    height: 480px;
 }
