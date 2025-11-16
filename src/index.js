@@ -1,8 +1,18 @@
 import "./style.css";
-import { navBar } from "./navBar";
+import { navBar } from "./navBar.js";
+import { contactContainer } from "./contact.js";
+// import { home } from "./homePage.js"
 
 
 let navigation = navBar();
+let contact = contactContainer();
+// let homePage = home();
+
+document.body.appendChild(navigation);
+document.body.appendChild(contact)
+
+// document.body.appendChild(homePage);
+
 
 navigation.addEventListener('click', (event) => {
     console.log(event.target.tagName, event.target.classList);
@@ -21,4 +31,5 @@ navigation.addEventListener('click', (event) => {
             break;
     }
 });
-document.body.appendChild(navigation);
+
+

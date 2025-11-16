@@ -5,7 +5,7 @@
 }
 :root{
     --bg-clr: #fefcfa;
-    --shadow-clr: #00280c;
+    --shadow-clr: #c2c2c2;
     --logo-clr: #ff8800;
 }
 html{
@@ -16,6 +16,7 @@ body{
     background-color: var(--bg-clr);
     overflow-x: hidden;
     padding: 0 60px;
+    position: relative;
 }
 
 
@@ -149,7 +150,7 @@ body{
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    position: relative;
+    /* position: relative; */
 }
 .circle1{
     background: var(--bg-clr);
@@ -176,4 +177,66 @@ body{
 img{
     width: 480px;
     height: 480px;
+}
+
+
+/* Contact page styles */
+.contact-container{
+    display: flex;
+    height: 80vh;
+    width: 100%;
+    box-shadow: 0px 0px 10px var(--shadow-clr);
+    border-radius: 17px;
+    padding: 7.5px 0 7.5px 7.5px;
+}
+.decoration-one {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    border: 50px solid var(--logo-clr);
+    border-radius: 60% 50% 29% 63% / 57% 40% 37% 34%;
+    opacity: .2;
+    top: -10%;
+    left: 50%;
+    z-index: -1;
+}
+.decoration-two {
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: var(--logo-clr);
+    border-radius: 60% 20% 33% 23% / 57% 92% 23% 23%;
+    opacity: .2;
+    top: 25%;
+    left: -10%;
+    z-index: -1;
+}
+.contact-info{
+    background: var(--logo-clr);
+    width: 150px;
+    flex-grow: 1;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 15px 0;
+}
+.contact-form{
+    /* background: var(--shadow-sclr); */
+    flex-grow: 2;
+}
+
+.contact-heading-div, .contact-telephone-div, .contact-email-div, .contact-location-div{
+    flex-grow: 1;
+    /* border: 1px solid black; */
+    padding: 0 20px;
+}
+
+.contact-heading{
+    font-size: 2.5rem;
+    padding-bottom: 10px;
+}
+.contact-paragraph{
+    width: 50ch;
+    font-size: 1.2rem;
 }
