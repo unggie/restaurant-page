@@ -5,4 +5,9 @@ export const makeElement = (tagName, text='', name="noClassGiven") => {
     element.textContent = text;
     return element
 }
+// export const appendElement = (...args) => {
+//     args.forEach((element) => {
+//         appendChild(element);
+//     })
+// }
 
