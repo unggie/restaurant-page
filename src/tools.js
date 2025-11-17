@@ -12,4 +12,13 @@ export const appendElement = (element, ...args) => {
     })
 }
 
+export const makeFormElement = (tagName, type, id, name="noClassGivne", required=false) => {
+    const element = document.createElement(tagName);
+    element.setAttribute("type", type);
+    element.setAttribute("id", id);
+    element.classList.add(name);
+    if (required) {
+        element.setAttribute("required");
+    }
+}
 // export {makeElement, appendElement}

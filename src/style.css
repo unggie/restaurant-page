@@ -48,14 +48,13 @@ body{
     width: 120px;
     height: 40px;
     background: none;
-    border: none;
-    /* border: 1px solid #000; */
-    transition: 250ms ease-in all;
+    border: 1px solid var(--bg-clr);
+    border-radius: 20px;
+    transition: 150ms ease all;
 }
 .nav-btn > button:hover{
-    /* box-shadow: 0px 0px 5px var(--shadow-clr); */
-    /* border-bottom: 1px solid rgb(255, 136, 0); */
-    text-decoration: underline;
+    border-radius: 20px;
+    border: 2px solid var(--logo-clr);
     cursor: pointer;
 }
 .sign-up{
@@ -81,13 +80,10 @@ body{
 .container{
     display: flex;
     height: 80vh;
-    /* padding: 0; */
     gap: 50px;
 }
 .article-div{
-    /* background-color: #2b2b2b; */
     background: var(--bg-clr);
-    /* border: 1px solid black; */
     flex-grow: 1;
     display: flex;
     flex-direction: column;
@@ -96,7 +92,6 @@ body{
 .heading-one{
     color: #181818;
     font-size: 7rem;
-    /* text-align: center; */
 }
 
 .sub-heading{
@@ -108,6 +103,14 @@ body{
     width: 60ch;
     font-size: 1.3rem;
     padding-left: 10px;
+}
+
+.time{
+    color: #181818;
+    width: 60ch;
+    font-size: 1.3rem;
+    padding: 10px 0 0 10px;
+    font-weight: 900;
 }
 
 .button-div{
@@ -150,7 +153,6 @@ body{
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    /* position: relative; */
 }
 .circle1{
     background: var(--bg-clr);
@@ -158,8 +160,8 @@ body{
     height: 100px;
     border-radius: 50%;
     position: absolute;
-    top: 27%;
-    left: -5px;
+    top: 45%;
+    left: 56%;
     transform: translate(-50%, -50%);
 }
 .circle2{
@@ -168,8 +170,8 @@ body{
     height: 200px;
     border-radius: 50%;
     position: absolute;
-    top: 25%;
-    right: -55%;
+    top: 27%;
+    right: -15%;
     transform: translate(-50%, -50%);
     opacity: 0.5;
     border-radius: 60% 40% 29% 71% / 66% 40% 60% 34% ;
@@ -213,7 +215,7 @@ img{
 }
 .contact-info{
     background: var(--logo-clr);
-    width: 150px;
+    width: 100px;
     flex-grow: 1;
     border-radius: 10px;
     display: flex;
@@ -222,16 +224,20 @@ img{
     padding: 15px 0;
 }
 .contact-form{
-    /* background: var(--shadow-sclr); */
     flex-grow: 2;
 }
 
 .contact-heading-div, .contact-telephone-div, .contact-email-div, .contact-location-div{
     flex-grow: 1;
-    /* border: 1px solid black; */
     padding: 0 20px;
 }
 
+.contact-telephone-div, .contact-email-div, .contact-location-div{
+    display: flex;
+    gap: 15px;
+    font-size: 1.3rem;
+    font-weight: 800;
+}
 .contact-heading{
     font-size: 2.5rem;
     padding-bottom: 10px;

@@ -1,7 +1,8 @@
 import img from "./images/pizza.png"
 import { makeElement, appendElement } from "./tools";
 
-let article = "Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti sint soluta maiores, dicta velit, repellendus error rerum quod accusamus optio illo incidunt fugiat dolores id eum voluptas nobis. Earum, voluptas."
+let article = "Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti sint soluta maiores, dicta velit, repellendus error rerum quod accusamus optio illo incidunt fugiat dolores id eum voluptas nobis. Earum, voluptas.";
+let workingHours = "MON-SAT: 7AM - 9PM & SUN: 8AM - 7PM"; 
 
 export const home = () => {
     const container = makeElement("div", "", "container");
@@ -15,6 +16,7 @@ export const home = () => {
     const headingOne = makeElement("h1", "Tasty Food", "heading-one");
     const subHeading = makeElement("h1", "Collections", "sub-heading");
     const paragraph = makeElement("p", article, "paragraph");
+    const time = makeElement("p", workingHours, "time");
     
     const buttonDiv = makeElement("div", "", "button-div");
     const buttonOne = makeElement("button", "make order", "button-one")
@@ -22,11 +24,11 @@ export const home = () => {
     
     image.src = `${img}`;
     
-    appendElement(imgDiv, circle1, circle2, image);
+    appendElement(imgDiv, image);
     appendElement(buttonDiv, buttonOne, buttonTwo)
-    appendElement(left, headingOne, subHeading, paragraph, buttonDiv);
+    appendElement(left, headingOne, subHeading, paragraph, time, buttonDiv);
     appendElement(right, imgDiv);
-    appendElement(container, left, right);
+    appendElement(container, left, right, circle1, circle2);
 
     return container;
 }
