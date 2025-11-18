@@ -76,7 +76,7 @@ body{
 
 
 
-/* Home page styles */
+/* ------------------- Home page styles ----------------------*/
 .container{
     display: flex;
     height: 80vh;
@@ -182,7 +182,7 @@ img{
 }
 
 
-/* Contact page styles */
+/* -------------------Contact page styles -----------------*/
 .contact-container{
     display: flex;
     height: 80vh;
@@ -320,3 +320,54 @@ label{
 .submit-btn:hover{
     cursor: pointer;
 }
+
+/* -------------------- Menu page style ----------------------*/
+.menu-container{
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-decoration-one {
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border: 50px solid var(--logo-clr);
+    border-radius: 55% 45% 70% 30% / 47% 30% 70% 53%; 
+    opacity: .2;
+    top: 50%;
+    left: 50%;
+    z-index: -1;
+}
+.menu-decoration-two {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background: var(--logo-clr);
+    border-radius: 37% 63% 27% 73% / 47% 65% 35% 53%; 
+    opacity: .2;
+    top: 50%;
+    left: 10%;
+    z-index: -1;
+}
+
+.menu-top{
+    display: flex;
+    justify-content: center;
+}
+
+.menu-heading{
+    color: #181818;
+    font-size: 3rem;
+}
+
+.card-body{
+    /* border: 1px solid black; */
+    height: 375px;
+    width: 300px;
+    background-image: url(./images/classicBurger.jpg);
+    background-size: cover;
+    border-radius: 20px;
+    box-shadow: 0 0 10px #323232;
+    border: none;
+}
+

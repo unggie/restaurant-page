@@ -1,16 +1,18 @@
 import "./style.css";
 import { navBar } from "./navBar.js";
-import { contactContainer } from "./contact.js";
-import { home } from "./homePage.js"
+import { menu } from "./menuPage.js";
+// import { contactContainer } from "./contact.js";
+// import { home } from "./homePage.js"
 
 
 let navigation = navBar();
-let contact = contactContainer();
+let menuPage = menu();
+// let contact = contactContainer();
 // let homePage = home();
 
 document.body.appendChild(navigation);
-document.body.appendChild(contact)
-
+document.body.appendChild(menuPage);
+// document.body.appendChild(contact)
 // document.body.appendChild(homePage);
 
 const navStyle = (navBar, position) => {
