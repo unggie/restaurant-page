@@ -1,4 +1,4 @@
-import { makeElement, appendElement } from "./tools";
+import { makeElement, appendElement, makeFormElement } from "./tools";
 import feather from 'feather-icons';
 
 const emailIcon = feather.icons.mail.toSvg();
@@ -49,11 +49,55 @@ export const contactContainer = () => {
 
     // Creating the form
     const form = makeElement("form", "", "form");
+    form.setAttribute("action", "#")
+
+    // creating form divs
+    const credentialDiv = makeElement("div", "", "credentials-div");
+    const subjectDiv = makeElement("div", "", "subject-div");
+    const messageDiv = makeElement("div", "", "message-div")
+    const submitDiv = makeElement("div", "", "submit-div");
+
+    // Creating form inputs
+
+    const fullName = makeFormElement("input", "text", "fullName", "full-name", true);
+    const fullNameLabel = makeElement("label", "Full name", "full-name-label");
+    fullNameLabel.setAttribute("for", "fullName");
+
+    const userEmail = makeFormElement("input", "email", "userEmail", "user-email", true);
+    const userEmailLabel = makeElement("label", "Your Email", "user-email-label");
+    userEmailLabel.setAttribute("for", "userEmail");
+
+    const subject = makeFormElement("input", "text", "subject", "subject", true);
+    const subjectLabel = makeElement("label", "Your Subject", "subject-label");
+    subjectLabel.setAttribute("for", "subject");
+
+    const message = makeFormElement("textarea", "", "textArea", "text-area", true);
+    message.setAttribute("placeholder", "Typing something here...");
+    message.setAttribute("rows", "5");
+    message.setAttribute("cols", "40");
+    const messageLabel = makeElement("label", "Message", "message-label");
+    messageLabel.setAttribute("for", "textArea");
+
+    const submitBtn = makeFormElement("input", "button", "submitBtn", "submit-btn", false);
+    submitBtn.setAttribute("value", "Send Message");
+
+    // Appending the form elements to the form divs
+    appendElement(credentialDiv, fullNameLabel, fullName, userEmailLabel, userEmail);
+    appendElement(subjectDiv, subjectLabel, subject);
+    appendElement(messageDiv, messageLabel, message);
+    appendElement(submitDiv, submitBtn);
+
+    // Appending the form divs to the form
+    appendElement(form, credentialDiv, subjectDiv, messageDiv, submitDiv);
+
+    // Appending the form divs to the container-right
+    appendElement(right, form);
     
-
+    // Appending contact information
     appendElement(contactHeading, heading, paragraph);
-
     appendElement(left, contactHeading, contactTelephone, contactEmail, contactLocation);
+
+
 
     appendElement(container, decorationOne, decorationTwo, left, right)
 

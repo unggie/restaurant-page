@@ -18,7 +18,8 @@ export const makeFormElement = (tagName, type, id, name="noClassGivne", required
     element.setAttribute("id", id);
     element.classList.add(name);
     if (required) {
-        element.setAttribute("required");
+        element.setAttribute("required", '');
     }
+    return element;
 }
 // export {makeElement, appendElement}

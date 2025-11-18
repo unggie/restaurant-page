@@ -17,7 +17,7 @@ const navStyle = (navBar, position) => {
     const buttonSection = navBar.childNodes[1];
     buttonSection.childNodes[position].style.background = "#ff8800";
     buttonSection.childNodes[position].style.borderRadius = "20px";
-
+    buttonSection.childNodes[position].style.color = "#fafafa";
 }
 
 navStyle(navigation, 0);

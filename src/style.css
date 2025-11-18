@@ -215,18 +215,17 @@ img{
 }
 .contact-info{
     background: var(--logo-clr);
-    width: 100px;
-    flex-grow: 1;
+    width: 450px;
     border-radius: 10px;
     display: flex;
     flex-direction: column;
-    flex-grow: 1;
     padding: 15px 0;
 }
 .contact-form{
-    flex-grow: 2;
-}
+    flex-grow: 1;
+    padding: 0 30px;
 
+}
 .contact-heading-div, .contact-telephone-div, .contact-email-div, .contact-location-div{
     flex-grow: 1;
     padding: 0 20px;
@@ -245,4 +244,79 @@ img{
 .contact-paragraph{
     width: 50ch;
     font-size: 1.2rem;
+}
+
+/* Styling form element */
+
+.form{
+    padding: 10px 20px 0 0;
+    color: black;
+}
+
+label{
+    font-size: 1.2rem;
+}
+
+.credentials-div{
+    display: grid;
+    grid-template-areas: 
+    "fullNameLabel emailLabel"
+    "fullName email";
+    column-gap: 10px;
+    row-gap: 10px;
+    margin-bottom: 30px;
+}
+.full-name-label{
+    grid-area: fullNameLabel;
+}
+.user-email-label{
+    grid-area: emailLabel;
+}
+
+.subject-div, .submit-div, .message-div {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* opacity: .8; */
+}
+.subject-div, .submit-div{
+    margin-bottom: 30px;
+}
+.message-div{
+    margin-bottom: 15px;
+}
+.full-name, .user-email, .subject{
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    border-bottom: 2px solid var(--logo-clr);
+    height: 35px;
+    padding: 0 7.5px;
+    font-size: 1rem;
+    opacity: .8;
+}
+.text-area{
+    border: 1px solid #ddd;
+    border-bottom: 2px solid var(--logo-clr);
+    border-radius: 5px;
+    padding: 7.5px;
+    font-size: 1rem;
+    resize: none;
+    overflow: auto;
+    opacity: .8;
+}
+.full-name:focus, .user-email:focus, .subject:focus, .text-area:focus{
+    outline: 1px solid var(--logo-clr);
+    box-shadow: 1px 1px 2px #e0e0e0;
+}
+.submit-btn{
+    width: 150px;
+    height: 50px;
+    font-size: 1.1rem;
+    color: #fefcfa;
+    border: 1px solid var(--logo-clr);
+    background: var(--logo-clr);
+    border-radius: 10px;
+}
+.submit-btn:hover{
+    cursor: pointer;
 }
