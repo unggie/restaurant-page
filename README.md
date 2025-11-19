@@ -14,14 +14,15 @@ and clean project organization.
 1.  [Introduction](#introduction)
 2.  [Features](#features)
 3.  [Project Structure](#project-structure)
-4.  [Installation](#installation)
-5.  [Available Scripts](#available-scripts)
-6.  [Webpack Configuration](#webpack-configuration)
-7.  [Modules Overview](#modules-overview)
-8.  [Styling](#styling)
-9.  [Assets & Icons](#assets--icons)
-10. [License](#license)
-11. [Author](#author)
+4.  [Visual & Demo](#)
+5.  [Installation](#installation)
+6.  [Available Scripts](#available-scripts)
+7.  [Webpack Configuration](#webpack-configuration)
+8.  [Modules Overview](#modules-overview)
+9.  [Styling](#styling)
+10.  [Assets & Icons](#assets--icons)
+11. [License](#license)
+12. [Author](#author)
 
 ------------------------------------------------------------------------
 
@@ -73,6 +74,11 @@ document.body.replaceChildren();
 Menu & contact sections use SVG icons dynamically injected via JS.
 
 ------------------------------------------------------------------------
+
+## 🖥️ **Visual & Demo**
+[live demo](https://unggie.github.io/restaurant-page/)
+
+---
 
 ## 📁 **Project Structure**
 
