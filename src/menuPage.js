@@ -1,4 +1,4 @@
-import { makeElement, appendElement } from "./tools";
+import { makeElement, appendElement, makeCard } from "./tools";
 import feather from 'feather-icons';
 
 // icons
@@ -6,6 +6,11 @@ const bookMarkIcon = feather.icons.bookmark.toSvg();
 
 // import images
 import burger from "./images/classicBurger.jpg";
+import pizza from "./images/pizza.jpg";
+import grilledChicken from "./images/grilledChicken.jpg";
+import salad from "./images/salad.jpg";
+import spaghetti from "./images/spaghetti.jpg";
+import honeyChicken from "./images/honeyGlazedChicken.jpg";
 
 export const menu = () => {
     // creating menu container
@@ -24,27 +29,17 @@ export const menu = () => {
     const mctHeading = makeElement("h1", heading, "menu-heading");
     appendElement(menuContainerTop, mctHeading);
 
-    // create food item card
-    const cardBody = makeElement("div", "", "card-body");
-    const cardBodyTop = makeElement("div", "", "cardBodyTop");
-    const cardBodyBottom = makeElement("div", "", "cardBodyBottom");
-    // const cardImg = makeElement("img", "", "card-image");
-    // cardImg.src = burger;
-
-    // Create divs fot the card element
-    const cardBodyTopDiv = makeElement("div", "", "card-top-div");
-    const cardBodyBottomHeadingDiv = makeElement("div", "", "card-heading");
-    const cardBodyBottomParaDiv = makeElement("div", "", "card-description");
-    const cardBodyBottomButtonDiv =  makeElement("div", "", "card-button-div");
-
-    // Create content to add to card divs
+    // create cards
+    const card1 = makeCard(burger, "Top pick", "Classic Burger", bookMarkIcon);
+    const card2 = makeCard(pizza, "Fun meal", "Pizza", bookMarkIcon); 
+    const card3 = makeCard(grilledChicken, "Spicy hot", "Grilled Chicken", bookMarkIcon); 
+    const card4 = makeCard(salad, "Veg", "Ceaser Salad", bookMarkIcon); 
+    const card5 = makeCard(spaghetti, "Best Seller", "Spaghetti", bookMarkIcon); 
+    const card6 = makeCard(honeyChicken, "Sweet & spicy", "Honey Chicken", bookMarkIcon); 
     
+    appendElement(menuContainerBottom, card1, card2, card3, card4, card5, card6);
 
-    appendElement(cardBody, cardBodyTop, cardBodyBottom);
-
-    appendElement(menuContainerBottom, cardBody);
-
-    // Append menu top and bottom to menu container
+    // Append menu top and bottom to menu containe
     appendElement(menuContainer, decorationOne, decorationTwo, menuContainerTop, menuContainerBottom);
     return menuContainer;
 }

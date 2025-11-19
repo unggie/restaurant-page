@@ -22,4 +22,35 @@ export const makeFormElement = (tagName, type, id, name="noClassGivne", required
     }
     return element;
 }
-// export {makeElement, appendElement}
+
+export const makeCard = (backgroundImage, tip, name, icon) => {
+     // create food item card
+    const cardBody = makeElement("div", "", "card-body");
+    const cardBodyTop = makeElement("div", "", "cardBodyTop");
+    const cardBodyBottom = makeElement("div", "", "cardBodyBottom");
+
+    cardBody.style.backgroundImage = `url(${backgroundImage})`;
+    cardBody.style.backgroundSize = "cover";
+
+    // Create divs fot the card element
+    const cardBodyTopDiv = makeElement("div", "", "card-top-div");
+    appendElement(cardBodyTop, cardBodyTopDiv);
+
+    let lorem = "Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut aut voluptates tempora reprehenderit earum expedita sapiente.";
+
+    const detail = makeElement("h1", tip, "card-detail");
+    const boommark = makeElement("div", "", "boommark");
+    boommark.innerHTML = icon;
+
+    appendElement(cardBodyTopDiv, detail, boommark);
+
+    const cardBodyBottomHeadingDiv = makeElement("h1", name, "card-heading");
+    const cardBodyBottomParaDiv = makeElement("p", lorem, "card-description");
+    const cardBodyBottomButtonDiv =  makeElement("button", "Add to cart", "card-button-div");
+
+    appendElement(cardBodyBottom, cardBodyBottomHeadingDiv, cardBodyBottomParaDiv, cardBodyBottomButtonDiv);
+
+    // Create content to add to card divs
+    appendElement(cardBody, cardBodyTop, cardBodyBottom);
+    return cardBody;
+}
