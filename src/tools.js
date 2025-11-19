@@ -5,13 +5,14 @@ export const makeElement = (tagName, text='', name="noClassGiven") => {
     element.textContent = text;
     return element
 }
+
 // Appends items from the agrs array to the first parameter(element)
 export const appendElement = (element, ...args) => {
     args.forEach((item) => {
         element.appendChild(item);
     })
 }
-
+// This function create form element e.g. inputs
 export const makeFormElement = (tagName, type, id, name="noClassGivne", required=false) => {
     const element = document.createElement(tagName);
     element.setAttribute("type", type);
@@ -22,7 +23,7 @@ export const makeFormElement = (tagName, type, id, name="noClassGivne", required
     }
     return element;
 }
-
+// This function creates card for the menu page
 export const makeCard = (backgroundImage, tip, name, icon) => {
      // create food item card
     const cardBody = makeElement("div", "", "card-body");

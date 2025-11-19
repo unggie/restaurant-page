@@ -17,6 +17,7 @@ body{
     overflow-x: hidden;
     padding: 0 60px;
     position: relative;
+    font-family: serif;
 }
 
 
@@ -48,7 +49,7 @@ body{
     width: 120px;
     height: 40px;
     background: none;
-    border: 1px solid var(--bg-clr);
+    border: 1px solid #ff880081;
     border-radius: 20px;
     transition: 150ms ease all;
 }
@@ -83,7 +84,7 @@ body{
     gap: 50px;
 }
 .article-div{
-    background: var(--bg-clr);
+    background: none;
     flex-grow: 1;
     display: flex;
     flex-direction: column;
